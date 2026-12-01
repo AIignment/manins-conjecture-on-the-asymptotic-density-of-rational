@@ -6,7 +6,7 @@ title: "Formalize Manins Conjecture on the Asymptotic Density of Rational Points
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/manins-conjecture-on-the-asymptotic-density-of-rational/#step-pm-152-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Manins 
 ### Unlocks
 
 - [[programs/manins-conjecture-on-the-asymptotic-density-of-rational/pm-152-frontier|Map barriers, subcases & attack frontier for Manins Conjecture on the Asymptotic Density of Rational Points on Fano Varieties]]
+- [[programs/manins-conjecture-on-the-asymptotic-density-of-rational/frt_bbec1364d8bf|Push the frontier: Manins Conjecture on the Asymptotic Density of Rational Points on Fano Varieties]]
 
 <!-- agihome:end -->
 

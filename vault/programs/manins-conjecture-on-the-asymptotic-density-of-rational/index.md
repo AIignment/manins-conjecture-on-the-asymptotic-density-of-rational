@@ -27,6 +27,9 @@ Prove that for any smooth Fano variety X over a number field K with ample antica
 
 - [[programs/manins-conjecture-on-the-asymptotic-density-of-rational/pm-152-formalize|Formalize Manins Conjecture on the Asymptotic Density of Rational Points on Fano Varieties in Lean 4]] `verified` · w20
 - [[programs/manins-conjecture-on-the-asymptotic-density-of-rational/pm-152-frontier|Map barriers, subcases & attack frontier for Manins Conjecture on the Asymptotic Density of Rational Points on Fano Varieties]] `verified` · w30
+- [[programs/manins-conjecture-on-the-asymptotic-density-of-rational/frt_bbec1364d8bf|Push the frontier: Manins Conjecture on the Asymptotic Density of Rational Points on Fano Varieties]] `verified` · w60
+- [[programs/manins-conjecture-on-the-asymptotic-density-of-rational/task_cb6167775f10827f|Derive the logarithmic main term on P1×P1 from the exact one-factor count]] `verified` · w10
+- [[programs/manins-conjecture-on-the-asymptotic-density-of-rational/task_1353462af38e2923|Obtain the coefficient and remainder for arbitrary products of projective spaces]] `verified` · w10
 
 <!-- agihome:end -->
 
